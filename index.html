@@ -238,8 +238,8 @@ footer span{color:#d8bd91;font-family:"Heebo",sans-serif;letter-spacing:1px}
 }
 
 /* SEBA CINEMATIC OPENING — preview only */
-#seba-cinematic{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 34%,rgba(255,255,255,.96) 0%,rgba(250,231,224,.94) 27%,rgba(224,190,174,.92) 57%,rgba(163,119,101,.96) 100%);color:#f8eee2;opacity:1;visibility:visible;transition:opacity 1s ease,visibility 1s ease;overflow:hidden}
-#seba-cinematic:before{content:"";position:absolute;inset:-12%;background:radial-gradient(ellipse at 18% 22%,rgba(255,255,255,.72),transparent 28%),radial-gradient(ellipse at 82% 26%,rgba(255,244,229,.7),transparent 24%),radial-gradient(ellipse at 50% 86%,rgba(255,225,213,.62),transparent 34%);filter:blur(12px);animation:sebaCinemaGlow 7s ease-in-out infinite alternate}
+#seba-cinematic{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 30%,#fffdfa 0%,#f7f3ed 38%,#e8dfd3 72%,#cdb8a8 100%);color:#f8eee2;opacity:1;visibility:visible;transition:opacity 1s ease,visibility 1s ease;overflow:hidden}
+#seba-cinematic:before{content:"";position:absolute;inset:-12%;background:radial-gradient(ellipse at 18% 22%,rgba(255,253,250,.78),transparent 28%),radial-gradient(ellipse at 82% 26%,rgba(183,154,104,.22),transparent 24%),radial-gradient(ellipse at 50% 86%,rgba(183,125,121,.2),transparent 34%);filter:blur(12px);animation:sebaCinemaGlow 7s ease-in-out infinite alternate}
 #seba-cinematic.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
 .seba-cinema-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center;padding:24px;animation:sebaCinemaRise 1.4s cubic-bezier(.2,.8,.2,1) both}
 .seba-cinema-logo{width:clamp(112px,24vw,174px);height:clamp(112px,24vw,174px);object-fit:cover;border-radius:50%;border:2px solid #d6b783;padding:5px;background:#fff;box-shadow:0 0 0 10px rgba(255,255,255,.32),0 0 65px rgba(190,139,119,.34);animation:sebaCinemaLogo 2.8s ease-in-out both}
