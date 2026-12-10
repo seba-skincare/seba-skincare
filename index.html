@@ -243,7 +243,7 @@ footer span{color:#d8bd91;font-family:"Heebo",sans-serif;letter-spacing:1px}
 #seba-cinematic.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
 .seba-cinema-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center;padding:24px;animation:sebaCinemaRise 1.4s cubic-bezier(.2,.8,.2,1) both}
 .seba-cinema-logo{width:clamp(112px,24vw,174px);height:clamp(112px,24vw,174px);object-fit:cover;border-radius:50%;border:2px solid #d6b783;padding:5px;background:#fff;box-shadow:0 0 0 10px rgba(255,255,255,.32),0 0 65px rgba(190,139,119,.34);animation:sebaCinemaLogo 2.8s ease-in-out both}
-.seba-cinema-title{font-family:inherit;font-size:clamp(2.2rem,8vw,4rem);font-weight:700;letter-spacing:.16em;background:linear-gradient(110deg,#8c672f 0%,#e5c27e 22%,#fff0bd 38%,#b58a45 52%,#f4d995 68%,#8c672f 100%);background-size:240% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#c39a55;text-shadow:0 3px 24px rgba(255,255,255,.48);filter:drop-shadow(0 3px 9px rgba(132,91,35,.25));animation:sebaCinemaText 1.8s .35s both,sebaCinemaGoldFlow 3.2s 1.4s linear infinite}
+.seba-cinema-title{font-family:inherit;font-size:clamp(2.2rem,8vw,4rem);font-weight:700;letter-spacing:.16em;background:linear-gradient(110deg,#8c672f 0%,#e5c27e 22%,#fff0bd 38%,#b58a45 52%,#f4d995 68%,#8c672f 100%);background-size:240% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#c39a55;text-shadow:0 3px 24px rgba(255,255,255,.48);filter:drop-shadow(0 3px 9px rgba(132,91,35,.25));transform-origin:center;animation:sebaCinemaSpiral 2.15s .25s cubic-bezier(.18,.78,.22,1) both,sebaCinemaGoldFlow 3.2s 1.4s linear infinite}
 .seba-cinema-sub{font-size:.85rem;letter-spacing:.28em;color:#765648;opacity:.9;animation:sebaCinemaText 1.8s .7s both}
 .seba-cinema-line{width:100px;height:1px;background:linear-gradient(90deg,transparent,#e5c18b,transparent);animation:sebaCinemaLine 2.3s .5s both}
 @keyframes sebaCinemaSweep{to{transform:rotate(360deg)}}
@@ -252,6 +252,7 @@ footer span{color:#d8bd91;font-family:"Heebo",sans-serif;letter-spacing:1px}
 @keyframes sebaCinemaRise{from{opacity:0;transform:translateY(28px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes sebaCinemaLogo{0%{transform:scale(.72) rotate(-12deg);filter:blur(5px);opacity:0}65%{transform:scale(1.06) rotate(3deg);filter:blur(0);opacity:1}100%{transform:scale(1) rotate(0)}}
 @keyframes sebaCinemaText{from{opacity:0;letter-spacing:.5em;filter:blur(5px)}to{opacity:1;letter-spacing:.16em;filter:blur(0)}}
+@keyframes sebaCinemaSpiral{0%{opacity:0;transform:perspective(700px) rotate(0deg) scale(.08) translateY(24px);filter:blur(9px)}48%{opacity:1;transform:perspective(700px) rotate(410deg) scale(1.13) translateY(-3px);filter:blur(1px)}72%{transform:perspective(700px) rotate(690deg) scale(.96) translateY(1px);filter:blur(0)}100%{opacity:1;transform:perspective(700px) rotate(720deg) scale(1) translateY(0);filter:blur(0)}}
 @keyframes sebaCinemaLine{from{transform:scaleX(0);opacity:0}to{transform:scaleX(1);opacity:1}}
 
 /* Random golden dust around the SEBA logo */
